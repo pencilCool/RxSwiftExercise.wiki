@@ -6,3 +6,7 @@
 - Disposing and terminating
 - Creating observable factories
 - Challenges
+
+###什么事observable
+observable 是 Rx 的核心概念
+你看到的“observable”，“observable sequence”， “sequence” 在Rx 中交替使用，其实它们指的都是一回事。
