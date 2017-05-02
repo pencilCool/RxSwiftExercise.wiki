@@ -13,5 +13,5 @@ observable 是 Rx 的核心概念
 其他语言中可能有 stream ---流 ----的概念，但习惯上我们在RxSwift 中用sequence 来称呼
 
 在RxSwift 中，或者一些sequence 相关的一些东西中，我们都为sequence。
-一个observable 就是一个sequence ，它附带了一些增强的特性。其实最终要的特性就是*asynchronous*
+一个observable 就是一个sequence ，它附带了一些增强的特性。其实最终要的特性就是 **asynchronous**
 
