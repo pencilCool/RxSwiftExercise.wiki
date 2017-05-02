@@ -53,12 +53,15 @@ public enum Event<Element> {
 
 ```
 example(of: "just, of, from") {
-    // 1
+    // 1 定义 一些整数常量，
     let one = 1
     let two = 2
     let three = 3
-    // 2
+    // 2 创建一个整数类型的可观察序列， 用了just 方法
     let observable: Observable<Int> = Observable<Int>.just(one)
 }
 ```
+just 方法的作用是：其实就是说创建一个可观察序列，它只包含(just)了一个元素
+just is a type method on Observable (Doubt) ----- just 是Observable
+方法的一种，但是在Rx 中，method 被称作是operators（运算符？）
 
