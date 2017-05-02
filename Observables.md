@@ -19,4 +19,9 @@ observable 制造出 事件 （event），这个制造的过程被称之为发�
 这些事件可以是 值，比如 numbers ，或者自定义的实例对象，他们可以是识别了的手势，比如：tap
 
 ### 生命周期
+next event ： observable emit 的一个element   a--->b--->c---- ...-->
+completed  ： emit 出去别人接盘后，不在emit了，就算terminated 了，之后就不能再emit了  a--->b--->c ---| -->
+error      :  是一种特殊的complete，发生之后也不能再emit了。 a----> b ---X---> c
+
+
 
