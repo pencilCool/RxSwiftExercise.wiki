@@ -29,7 +29,7 @@ a---b---c ---| -->
 error      :  是一种特殊的complete，发生之后也不能再emit了。 
 a---- b ---X---
 
-总之observable 发射 next 事件，事件中包裹了一些元素，他们一直进行这，直到发生 错误，或者任务完成。
+总之observable 发射 next 事件，事件中包裹了一些元素，他们一直进行着，直到发生 错误，或者任务完成。
 
 查看源代码：[Event的定义](https://github.com/ReactiveX/RxSwift/blob/master/RxSwift/Event.swift) 
 
@@ -40,10 +40,25 @@ a---- b ---X---
 /// **next\* (error | completed)**
 public enum Event<Element> {
     /// Next element is produced.
-    case next(Element)
+    case next(Element)  // 包含了 Element元素
     /// Sequence terminated with an error.
-    case error(Swift.Error)
+    case error(Swift.Error) // 不包含 Element元素，只包含错误信息
+    /// Sequence completed successfully.
+    case completed // 也不包含Element 元素
+}
 
 ```
 
+### 创建一个Observable
+
+```
+example(of: "just, of, from") {
+    // 1
+    let one = 1
+    let two = 2
+    let three = 3
+    // 2
+    let observable: Observable<Int> = Observable<Int>.just(one)
+}
+```
 
