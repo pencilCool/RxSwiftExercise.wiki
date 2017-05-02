@@ -1,4 +1,4 @@
-# Section 1： get stated with RxSwift
+# Section 1： Get started with RxSwift
 
 ## Hello RxSwift
 ## Observables
@@ -23,7 +23,7 @@
 ## Intermediate RxCocoa
 
 
-# section 4：Intermediate RxSwift/RxCocoa
+# Section 4：Intermediate RxSwift/RxCocoa
 
 ## Error Handing in Practice
 ## Intro to Schedulers
@@ -40,10 +40,10 @@
 ## RxAlamofire
 
 
-# section 6： Putting it All together
+# Section 6： Putting it All together
 
 ## MVVM with RxSwift
-## Buiding a complete RxSwift App
+## Building a complete RxSwift App
 
 
 # Conclusion
