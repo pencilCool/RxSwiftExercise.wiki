@@ -20,11 +20,30 @@ observable 制造出 事件 （event），这个制造的过程被称之为发�
 
 
 ### 生命周期
-next event ： observable emit 的一个element   a--->b--->c---- ...-->
+next event ： observable emit 的一个element 
+a---b---c---- ...-->
 
-completed  ： emit 出去别人接盘后，不在emit了，就算terminated 了，之后就不能再emit了  a--->b--->c ---| -->
+completed  ： emit 出去别人接盘后，不在emit了，就算terminated 了，之后就不能再emit了  
+a---b---c ---| -->
 
-error      :  是一种特殊的complete，发生之后也不能再emit了。 a----> b ---X---> c
+error      :  是一种特殊的complete，发生之后也不能再emit了。 
+a---- b ---X---
 
+总之observable 发射 next 事件，事件中包裹了一些元素，他们一直进行这，直到发生 错误，或者任务完成。
+
+查看源代码：[Event的定义](https://github.com/ReactiveX/RxSwift/blob/master/RxSwift/Event.swift) 
+
+```
+// Represents a sequence event.
+///
+/// Sequence grammar:
+/// **next\* (error | completed)**
+public enum Event<Element> {
+    /// Next element is produced.
+    case next(Element)
+    /// Sequence terminated with an error.
+    case error(Swift.Error)
+
+```
 
 
