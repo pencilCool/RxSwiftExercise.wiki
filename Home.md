@@ -1,51 +1,51 @@
-# Section 1： Get started with RxSwift
+##  Section 1： Get started with RxSwift
 
-## Hello RxSwift
-## Observables
-## Subjects
-## Observers and Subjects in Practice
-
-
-# Section 2：Operators and Best Practice
-
-## Filtering Operators
-## Filtering Operators in Practice
-## Transforming Operators
-## Transforming Operators in Practice
-## Combining Operators
-## Combining Operators in Practice
-## Time Based Operators
+### Hello RxSwift
+### Observables
+### Subjects
+### Observers and Subjects in Practice
 
 
-# section 3：iOS App with RxSwift
+## Section 2：Operators and Best Practice
 
-## Beginning RxCocoa
-## Intermediate RxCocoa
-
-
-# Section 4：Intermediate RxSwift/RxCocoa
-
-## Error Handing in Practice
-## Intro to Schedulers
-## Testing with RxTest
-## Creating custom Reactive Extensions
+### Filtering Operators
+### Filtering Operators in Practice
+#### Transforming Operators
+### Transforming Operators in Practice
+### Combining Operators
+### Combining Operators in Practice
+### Time Based Operators
 
 
-# section 5: RxSwift Community Cookbook
+## section 3：iOS App with RxSwift
 
-## Table and Collection Views
-## Action
-## RxGesture
-## RxReaIm
-## RxAlamofire
+### Beginning RxCocoa
+### Intermediate RxCocoa
 
 
-# Section 6： Putting it All together
+## Section 4：Intermediate RxSwift/RxCocoa
 
-## MVVM with RxSwift
-## Building a complete RxSwift App
+### Error Handing in Practice
+### Intro to Schedulers
+### Testing with RxTest
+### Creating custom Reactive Extensions
 
 
-# Conclusion
+## section 5: RxSwift Community Cookbook
+
+### Table and Collection Views
+### Action
+### RxGesture
+### RxReaIm
+### RxAlamofire
+
+
+## Section 6： Putting it All together
+
+### MVVM with RxSwift
+### Building a complete RxSwift App
+
+
+## Conclusion
 
 
