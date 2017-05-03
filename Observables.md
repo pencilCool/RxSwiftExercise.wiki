@@ -65,3 +65,19 @@ just 方法的作用是：其实就是说创建一个可观察序列，它只包
 just is a type method on Observable (Doubt) ----- just 是Observable
 方法的一种，但是在Rx 中，method 被称作是operators（运算符？）
 
+
+
+## 小结
+写playground 的小 tips： 可以定义一个函数隔离命名域
+
+```
+public func example(of description: String, action: () -> Void) {
+  print("\n--- Example of:", description, "---")
+  action()
+}
+
+```
+
+
+
+
