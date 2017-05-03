@@ -65,6 +65,7 @@ just 方法的作用是：其实就是说创建一个可观察序列，它只包
 just is a type method on Observable (Doubt) ----- just 是Observable
 方法的一种，但是在Rx 中，method 被称作是operators（运算符？）
 
+observable 只有字被订阅了的时候，才能发送事件
 
 
 ## 小结
@@ -78,6 +79,14 @@ public func example(of description: String, action: () -> Void) {
 
 ```
 
+## 文章中的伏笔
+Note: If you have code completion suggestions turned on in Xcode preferences, you may be asked for handlers for the other events. Ignore these for now.
 
+But what use is an empty observable? Well, they’re handy when you want to return an observable that immediately terminates, or intentionally has zero values.
+ 
+Infinite duration   ---- hang on until the Challenges section
+
+
+There’s actually a better place, than in the onNext handler, to put code that transforms the emitted element . You’ll learn about that in Chapter 7, “Transforming Operators.”
 
 
